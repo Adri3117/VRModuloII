@@ -101,7 +101,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9aa83d89703970543ba8324a25a790a5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BulletProjectile
-  lifeTime: 3
+  lifeTime: 8
 --- !u!65 &440190217945324773
 BoxCollider:
   m_ObjectHideFlags: 0
